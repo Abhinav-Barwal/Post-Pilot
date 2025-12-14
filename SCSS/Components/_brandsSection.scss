@@ -1,0 +1,79 @@
+.brandsSection {
+    .brandContainer {
+        @include h2Center (666px);
+
+        @media screen and (max-width:$breakpoint-xxl) {
+            max-width: 1098px;
+            min-height: 560px;
+        }
+
+        .brandheading {
+            max-width: 684px;
+            min-height: 155px;
+
+            @media screen and (max-width:$breakpoint-xxl) {
+                font-size: 660px;
+            }
+
+            h2 {
+                text-align: center;
+
+                @media screen and (max-width:$breakpoint-xxl) {
+                    font-size: 56px;
+                }
+
+                @media screen and (max-width:$breakpoint-xl) {
+                    font-size: 56px;
+                }
+
+                @media screen and (max-width:$breakpoint-md) {
+                    font-size: 40px;
+                }
+
+                span {
+                    @include h2span;
+                }
+            }
+
+        }
+
+        .brandBar {
+            max-width: 1290px;
+            display: flex;
+            justify-content: center;
+            width: 100%;
+
+            .brand1 {
+                @include Brands (184px);
+
+                @media screen and (max-width:$breakpoint-xxl) {
+                    @include Brands (144px);
+                }
+            }
+
+            .brand2 {
+                @include Brands (235px);
+
+                @media screen and (max-width:$breakpoint-xxl) {
+                    @include Brands (200px);
+                }
+            }
+
+            .brand3 {
+                @include Brands (166px);
+
+                @media screen and (max-width:$breakpoint-xxl) {
+                    @include Brands (160px);
+                }
+            }
+
+            .brand4 {
+                @include Brands (60px);
+
+                @media screen and (max-width:$breakpoint-xxl) {
+                    @include Brands (50px);
+                }
+            }
+        }
+    }
+}

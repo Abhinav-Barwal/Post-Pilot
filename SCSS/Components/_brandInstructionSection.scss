@@ -1,0 +1,92 @@
+.brandInstructionSection {
+    .braninstrContainer {
+        min-height: 1350px;
+        max-width: 1440px;
+        display: flex;
+        justify-content: center;
+
+        @media screen and (max-width:$breakpoint-xxl) {
+            max-width: 1098px;
+            min-height: 1435px;
+        }
+
+        @media screen and (max-width: $breakpoint-xl) {
+            min-height: 1200px;
+        }
+
+        .brandinstrRow {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 1290px;
+            width: 100%;
+
+            .brandinstrCol1 {
+                max-width: 1024px;
+                min-height: 168px;
+
+                @media screen and (max-width:$breakpoint-xxl) {
+                    max-width: 840px;
+                }
+
+                h2 {
+                    margin: auto;
+
+                    span {
+                        @include h2span;
+                    }
+                }
+            }
+
+            .brandinstrCol2 {
+                max-width: 1290px;
+                width: 100%;
+                min-height: 961px;
+                display: flex;
+                justify-content: space-between;
+                flex-direction: column;
+
+                @media screen and (max-width: $breakpoint-xl) {
+                    min-height: 900px;
+                }
+
+                .brandCardRow {
+                    display: flex;
+                    justify-content: space-between;
+
+                    .brandMainCol {
+                        @media screen and (max-width: $breakpoint-lg) {
+                            display: flex;
+                            justify-content: center;
+                        }
+                    }
+
+                    .brandCardCol1 {
+                        @include cards (#FDF3EA);
+                    }
+
+                    .brandCardCol2 {
+                        @include cards (#E0F8F2);
+                    }
+
+                    .brandCardCol3 {
+                        @include cards (#EEECFF);
+                    }
+
+                    .brandCardCol4 {
+                        @include cards (#D9F2F7);
+                    }
+
+                    .brandCardCol5 {
+                        @include cards (#FAEDED);
+                    }
+
+                    .brandCardCol6 {
+                        @include cards (#F1F1F1);
+                    }
+                }
+            }
+        }
+    }
+}

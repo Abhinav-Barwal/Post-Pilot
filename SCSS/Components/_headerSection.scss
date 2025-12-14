@@ -1,0 +1,163 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+}
+
+section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.container {
+    max-width: 1440px;
+    padding: 20px;
+}
+
+.header {
+    .headContainer {
+        padding: 0px 50px;
+
+        @media screen and (max-width:$breakpoint-xxl) {
+            max-width: 1098px;
+            min-height: 53px;
+        }
+
+        .navbar {
+            padding-bottom: 0px;
+            min-height: 70px;
+            align-items: end;
+            position: static;
+
+            @media screen and (max-width:$breakpoint-xxl) {
+                min-height: 50px;
+            }
+
+            @media screen and (max-width:$breakpoint-lg) {
+                align-items: start;
+                height: 100%;
+                padding-bottom: 20px;
+            }
+
+            .container-fluid {
+                padding: 0px;
+
+                .logo {
+                    display: flex;
+                    align-items: end;
+                    max-width: 162px;
+                    min-height: 40px;
+
+                    @media screen and (max-width:$breakpoint-xxl) {
+                        max-width: 130px;
+                        min-height: 40px;
+                    }
+
+                }
+
+                .logo img {
+                    width: 100%;
+                    height: 100%;
+                }
+
+                .navbar-collapse {
+                    max-width: 747px;
+                    min-height: 40px;
+
+                    // position: relative;
+                    .navbar-nav {
+                        min-height: 40px;
+                        align-items: end;
+
+                        @media screen and (max-width:$breakpoint-lg) {
+                            align-items: start;
+                        }
+
+                        .customdropdown {
+                            position: static;
+
+                            .dropdown-item:hover {
+                                background-color: #fff;
+                                color: #c8f7eb;
+                            }
+
+                            .dropdown-menu {
+                                left: 0px;
+                            }
+
+                            &:hover .dropdown-menu {
+                                display: block;
+                            }
+                        }
+
+                        .nav-item {
+                            font-size: $font-size-sm;
+                            color: $primary-color;
+                            font-weight: $third-weight;
+
+                            @media screen and (max-width:$breakpoint-xxl) {
+                                font-size: 12px;
+                            }
+
+                            .nav-link {
+                                padding-bottom: 0px;
+                                padding-left: 20px;
+
+                                .arrow {
+                                    font-size: 16px;
+                                    font-weight: $secondary-weight;
+
+                                    @media screen and (max-width:$breakpoint-xxl) {
+                                        font-size: 12px;
+                                    }
+                                }
+
+                                @media screen and (max-width:$breakpoint-lg) {
+                                    padding-top: 20px;
+                                }
+                            }
+
+                            .nav-link:hover {
+                                color: #c8f7eb;
+                            }
+                        }
+                    }
+
+                    .headBtns {
+                        position: absolute;
+                        right: 0px;
+
+                        .primaryBtn1 {
+                            @media screen and (max-width:$breakpoint-lg) {
+                                max-width: 100%;
+                                width: 100%;
+                                display: block;
+                                margin-top: 15px;
+                            }
+                        }
+
+                        .primaryBtn2 {
+                            @media screen and (max-width:$breakpoint-lg) {
+                                max-width: 100%;
+                                width: 100%;
+                                display: block;
+                                margin: 0px;
+                                margin-top: 15px;
+
+                            }
+                        }
+
+                        @media screen and (max-width:$breakpoint-lg) {
+                            position: static;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

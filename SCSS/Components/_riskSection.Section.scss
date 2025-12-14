@@ -1,0 +1,119 @@
+.riskSection {
+    background-color: #FF6D2C;
+
+    .riskContainer {
+        max-width: 1440px;
+        min-height: 600px;
+        padding: 0px 20px;
+
+        @media screen and (max-width:$breakpoint-xxl) {
+            max-width: 1098px;
+        }
+
+        @media screen and (max-width:$breakpoint-xl) {
+            min-height: 550px;
+        }
+
+        @media screen and (max-width:$breakpoint-lg) {
+            min-height: 465px;
+        }
+
+        @media screen and (max-width:$breakpoint-sm) {
+            min-height: 420px;
+        }
+
+        .riskRow {
+            .riskCol1 {
+                min-height: 420px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                @media screen and (max-width:$breakpoint-md) {
+                    width: 100%;
+                }
+
+                .riskCont {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-around;
+                    min-height: 420px;
+
+                    @media screen and (max-width:$breakpoint-md) {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        min-height: 325px;
+                    }
+
+                    h2 {
+                        text-align: start;
+                        color: $third-color;
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            text-align: center;
+                        }
+                    }
+
+                    .primaryPahra {
+                        color: $third-color;
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            text-align: center;
+                        }
+                    }
+
+                    .riskRating {
+                        display: flex;
+
+                        .box2 {
+                            padding-left: 40px;
+                            color: $third-color;
+
+                        }
+                    }
+
+                    .primaryPahra {
+                        color: $third-color;
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            text-align: center;
+                        }
+                    }
+                }
+            }
+
+            .riskCol2 {
+                @media screen and (max-width:$breakpoint-md) {
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                }
+
+                .riskImg {
+                    width: 596px;
+                    height: 600px;
+
+                    @media screen and (max-width:$breakpoint-xl) {
+                        width: 498px;
+                        height: 550px;
+                    }
+
+                    @media screen and (max-width:$breakpoint-lg) {
+                        width: 394px;
+                        height: 467px;
+                    }
+
+                    @media screen and (max-width:$breakpoint-sm) {
+                        display: none;
+                    }
+                }
+
+                .riskImg img {
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+        }
+    }
+}

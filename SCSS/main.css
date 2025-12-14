@@ -1,0 +1,2854 @@
+.primaryBtn1 {
+  max-width: 184px;
+  min-height: 44px;
+  background-color: #fff;
+  padding: 15px 27px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 15px;
+  border: 2px solid #2e2f35;
+  box-shadow: 2.5px 2.5px #2e2f35;
+  cursor: pointer;
+}
+.primaryBtn1 a {
+  color: #2e2f35;
+  text-decoration: none;
+}
+@media screen and (max-width: 1440px) {
+  .primaryBtn1 {
+    max-width: 116px;
+    min-height: 37px;
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .primaryBtn1 {
+    max-width: 116px;
+    min-height: 37px;
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+}
+
+.primaryBtn1:hover {
+  background-color: #2e2f35;
+  border: 2px solid #fff;
+  box-shadow: 2.5px 2.5px #fff;
+  transition: 0.5s ease;
+}
+.primaryBtn1:hover a {
+  color: #fff;
+}
+
+.primaryBtn2 {
+  max-width: 184px;
+  min-height: 44px;
+  margin: 0px 10px;
+  background-color: #FF6D2C;
+  padding: 15px 27px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 15px;
+  border: 2px solid #2e2f35;
+  box-shadow: 2.5px 2.5px #2e2f35;
+  cursor: pointer;
+}
+.primaryBtn2 a {
+  color: #fff;
+  text-decoration: none;
+}
+@media screen and (max-width: 1440px) {
+  .primaryBtn2 {
+    max-width: 125px;
+    min-height: 37px;
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .primaryBtn2 {
+    max-width: 116px;
+    min-height: 37px;
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+}
+
+.primaryBtn2:hover {
+  background-color: #fff;
+  border: 2px solid #FF6D2C;
+  box-shadow: 2.5px 2.5px #FF6D2C;
+  transition: 0.5s ease;
+}
+.primaryBtn2:hover a {
+  color: #FF6D2C;
+}
+
+h1 {
+  font-size: 82px;
+  font-weight: 700;
+  font-family: "Inter", "Helvetica", sans-serif;
+}
+@media screen and (max-width: 1440px) {
+  h1 {
+    font-size: 58px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  h1 {
+    font-size: 63px;
+  }
+}
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: 40px;
+  }
+}
+
+h2 {
+  font-size: 63px;
+  font-weight: 700;
+  text-align: center;
+  padding: 0px 10px;
+}
+@media screen and (max-width: 1440px) {
+  h2 {
+    font-size: 52px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  h2 {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  h2 {
+    font-size: 40px;
+  }
+}
+
+h3 {
+  font-size: 60px;
+  font-weight: 700;
+}
+@media screen and (max-width: 1440px) {
+  h3 {
+    font-size: 52px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  h3 {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  h3 {
+    font-size: 40px;
+  }
+}
+
+.primaryPahra {
+  font-size: 20px;
+}
+@media screen and (max-width: 1440px) {
+  .primaryPahra {
+    font-size: 13px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .primaryPahra {
+    font-size: 15px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .primaryPahra {
+    font-size: 10px;
+  }
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Helvetica", "Arial", sans-serif;
+}
+
+section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.container {
+  max-width: 1440px;
+  padding: 20px;
+}
+
+.header .headContainer {
+  padding: 0px 50px;
+}
+@media screen and (max-width: 1440px) {
+  .header .headContainer {
+    max-width: 1098px;
+    min-height: 53px;
+  }
+}
+.header .headContainer .navbar {
+  padding-bottom: 0px;
+  min-height: 70px;
+  align-items: end;
+  position: static;
+}
+@media screen and (max-width: 1440px) {
+  .header .headContainer .navbar {
+    min-height: 50px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .header .headContainer .navbar {
+    align-items: start;
+    height: 100%;
+    padding-bottom: 20px;
+  }
+}
+.header .headContainer .navbar .container-fluid {
+  padding: 0px;
+}
+.header .headContainer .navbar .container-fluid .logo {
+  display: flex;
+  align-items: end;
+  max-width: 162px;
+  min-height: 40px;
+}
+@media screen and (max-width: 1440px) {
+  .header .headContainer .navbar .container-fluid .logo {
+    max-width: 130px;
+    min-height: 40px;
+  }
+}
+.header .headContainer .navbar .container-fluid .logo img {
+  width: 100%;
+  height: 100%;
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse {
+  max-width: 747px;
+  min-height: 40px;
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav {
+  min-height: 40px;
+  align-items: end;
+}
+@media screen and (max-width: 992px) {
+  .header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav {
+    align-items: start;
+  }
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .customdropdown {
+  position: static;
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .customdropdown .dropdown-item:hover {
+  background-color: #fff;
+  color: #c8f7eb;
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .customdropdown .dropdown-menu {
+  left: 0px;
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .customdropdown:hover .dropdown-menu {
+  display: block;
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .nav-item {
+  font-size: 14px;
+  color: #2e2f35;
+  font-weight: 500;
+}
+@media screen and (max-width: 1440px) {
+  .header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .nav-item {
+    font-size: 12px;
+  }
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .nav-item .nav-link {
+  padding-bottom: 0px;
+  padding-left: 20px;
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .nav-item .nav-link .arrow {
+  font-size: 16px;
+  font-weight: 600;
+}
+@media screen and (max-width: 1440px) {
+  .header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .nav-item .nav-link .arrow {
+    font-size: 12px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .nav-item .nav-link {
+    padding-top: 20px;
+  }
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .navbar-nav .nav-item .nav-link:hover {
+  color: #c8f7eb;
+}
+.header .headContainer .navbar .container-fluid .navbar-collapse .headBtns {
+  position: absolute;
+  right: 0px;
+}
+@media screen and (max-width: 992px) {
+  .header .headContainer .navbar .container-fluid .navbar-collapse .headBtns .primaryBtn1 {
+    max-width: 100%;
+    width: 100%;
+    display: block;
+    margin-top: 15px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .header .headContainer .navbar .container-fluid .navbar-collapse .headBtns .primaryBtn2 {
+    max-width: 100%;
+    width: 100%;
+    display: block;
+    margin: 0px;
+    margin-top: 15px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .header .headContainer .navbar .container-fluid .navbar-collapse .headBtns {
+    position: static;
+  }
+}
+
+.heroSection {
+  background-color: #e0f8f2;
+}
+.heroSection .heroContainer {
+  min-height: 756px;
+  background-image: url(/./IMG/hero\ IMG-2.png), url(/./IMG/hero\ IMG-1.png);
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  display: flex;
+  align-items: center;
+}
+@media screen and (max-width: 1440px) {
+  .heroSection .heroContainer {
+    max-width: 1098px;
+    min-height: 589px;
+    background-size: 450px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .heroSection .heroContainer {
+    min-height: 698px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .heroSection .heroContainer {
+    background-image: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 768px) {
+  .heroSection .heroContainer {
+    min-height: 419px;
+  }
+}
+.heroSection .heroContainer .herocontent {
+  max-width: 780px;
+  width: 100%;
+  min-height: 500px;
+}
+@media screen and (max-width: 1440px) {
+  .heroSection .heroContainer .herocontent {
+    min-height: 397px;
+    max-width: 560px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .heroSection .heroContainer .herocontent {
+    min-height: 395px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .heroSection .heroContainer .herocontent {
+    min-height: 286px;
+    max-width: 372px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .heroSection .heroContainer .herocontent h1 {
+    text-align: center;
+  }
+}
+.heroSection .heroContainer .herocontent h1 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .heroSection .heroContainer .herocontent h1 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .heroSection .heroContainer .herocontent h1 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .heroSection .heroContainer .herocontent h1 span {
+    font-size: 40px;
+  }
+}
+.heroSection .heroContainer .herocontent .primaryPahra {
+  margin: 20px 0px;
+}
+@media screen and (max-width: 768px) {
+  .heroSection .heroContainer .herocontent .primaryPahra {
+    text-align: center;
+  }
+}
+.heroSection .heroContainer .herocontent .bottomContent {
+  max-width: 370px;
+}
+.heroSection .heroContainer .herocontent .bottomContent .heroRating {
+  display: flex;
+}
+.heroSection .heroContainer .herocontent .bottomContent .heroRating .box2 {
+  padding: 0px 40px;
+  max-width: 213px;
+  min-height: 72px;
+}
+@media screen and (max-width: 1200px) {
+  .heroSection .heroContainer .herocontent .bottomContent .heroRating .box2 {
+    max-width: 195px;
+    min-height: 70px;
+    padding: 0px 35px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .heroSection .heroContainer .herocontent .bottomContent .heroRating .box2 {
+    max-width: 134px;
+    min-height: 60px;
+    padding: 0px 25px;
+  }
+}
+.heroSection .heroContainer .herocontent .bottomContent .heroRating .box2 .ratingPahra {
+  font-size: 16px;
+  font-weight: 500;
+  padding-top: 5px;
+}
+@media screen and (max-width: 1200px) {
+  .heroSection .heroContainer .herocontent .bottomContent .heroRating .box2 .ratingPahra {
+    font-size: 15px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .heroSection .heroContainer .herocontent .bottomContent .heroRating .box2 .ratingPahra {
+    font-size: 10px;
+  }
+}
+.heroSection .heroContainer .herocontent .bottomContent .heroRating .box2 img {
+  max-width: 21px;
+  min-height: 19px;
+}
+@media screen and (max-width: 1200px) {
+  .heroSection .heroContainer .herocontent .bottomContent .heroRating .box2 img {
+    max-width: 15px;
+    min-height: 16px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .heroSection .heroContainer .herocontent .bottomContent .heroRating .box2 img {
+    max-width: 8px;
+    min-height: 10px;
+  }
+}
+
+.brandsSection .brandContainer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+  min-height: 666px;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer {
+    max-width: 1098px;
+    min-height: 560px;
+  }
+}
+.brandsSection .brandContainer .brandheading {
+  max-width: 684px;
+  min-height: 155px;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandheading {
+    font-size: 660px;
+  }
+}
+.brandsSection .brandContainer .brandheading h2 {
+  text-align: center;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandheading h2 {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .brandsSection .brandContainer .brandheading h2 {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .brandsSection .brandContainer .brandheading h2 {
+    font-size: 40px;
+  }
+}
+.brandsSection .brandContainer .brandheading h2 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandheading h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .brandsSection .brandContainer .brandheading h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .brandsSection .brandContainer .brandheading h2 span {
+    font-size: 40px;
+  }
+}
+.brandsSection .brandContainer .brandBar {
+  max-width: 1290px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.brandsSection .brandContainer .brandBar .brand1 {
+  max-width: 284px;
+  min-height: 249px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand1 {
+    max-width: 230px;
+    min-height: 240px;
+  }
+}
+.brandsSection .brandContainer .brandBar .brand1 .brand1logo {
+  max-width: 284px;
+  min-height: 193px;
+}
+.brandsSection .brandContainer .brandBar .brand1 .brand1logo img {
+  width: 100%;
+  height: 100%;
+}
+.brandsSection .brandContainer .brandBar .brand1 .brand1Cont {
+  max-width: 184px;
+  min-height: 32px;
+}
+.brandsSection .brandContainer .brandBar .brand1 .brand1Cont img {
+  width: 100%;
+  height: 100%;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand1 {
+    max-width: 284px;
+    min-height: 249px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+  }
+}
+@media screen and (max-width: 1440px) and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand1 {
+    max-width: 230px;
+    min-height: 240px;
+  }
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand1 .brand1logo {
+    max-width: 284px;
+    min-height: 193px;
+  }
+  .brandsSection .brandContainer .brandBar .brand1 .brand1logo img {
+    width: 100%;
+    height: 100%;
+  }
+  .brandsSection .brandContainer .brandBar .brand1 .brand1Cont {
+    max-width: 144px;
+    min-height: 32px;
+  }
+  .brandsSection .brandContainer .brandBar .brand1 .brand1Cont img {
+    width: 100%;
+    height: 100%;
+  }
+}
+.brandsSection .brandContainer .brandBar .brand2 {
+  max-width: 284px;
+  min-height: 249px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand2 {
+    max-width: 230px;
+    min-height: 240px;
+  }
+}
+.brandsSection .brandContainer .brandBar .brand2 .brand1logo {
+  max-width: 284px;
+  min-height: 193px;
+}
+.brandsSection .brandContainer .brandBar .brand2 .brand1logo img {
+  width: 100%;
+  height: 100%;
+}
+.brandsSection .brandContainer .brandBar .brand2 .brand1Cont {
+  max-width: 235px;
+  min-height: 32px;
+}
+.brandsSection .brandContainer .brandBar .brand2 .brand1Cont img {
+  width: 100%;
+  height: 100%;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand2 {
+    max-width: 284px;
+    min-height: 249px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+  }
+}
+@media screen and (max-width: 1440px) and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand2 {
+    max-width: 230px;
+    min-height: 240px;
+  }
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand2 .brand1logo {
+    max-width: 284px;
+    min-height: 193px;
+  }
+  .brandsSection .brandContainer .brandBar .brand2 .brand1logo img {
+    width: 100%;
+    height: 100%;
+  }
+  .brandsSection .brandContainer .brandBar .brand2 .brand1Cont {
+    max-width: 200px;
+    min-height: 32px;
+  }
+  .brandsSection .brandContainer .brandBar .brand2 .brand1Cont img {
+    width: 100%;
+    height: 100%;
+  }
+}
+.brandsSection .brandContainer .brandBar .brand3 {
+  max-width: 284px;
+  min-height: 249px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand3 {
+    max-width: 230px;
+    min-height: 240px;
+  }
+}
+.brandsSection .brandContainer .brandBar .brand3 .brand1logo {
+  max-width: 284px;
+  min-height: 193px;
+}
+.brandsSection .brandContainer .brandBar .brand3 .brand1logo img {
+  width: 100%;
+  height: 100%;
+}
+.brandsSection .brandContainer .brandBar .brand3 .brand1Cont {
+  max-width: 166px;
+  min-height: 32px;
+}
+.brandsSection .brandContainer .brandBar .brand3 .brand1Cont img {
+  width: 100%;
+  height: 100%;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand3 {
+    max-width: 284px;
+    min-height: 249px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+  }
+}
+@media screen and (max-width: 1440px) and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand3 {
+    max-width: 230px;
+    min-height: 240px;
+  }
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand3 .brand1logo {
+    max-width: 284px;
+    min-height: 193px;
+  }
+  .brandsSection .brandContainer .brandBar .brand3 .brand1logo img {
+    width: 100%;
+    height: 100%;
+  }
+  .brandsSection .brandContainer .brandBar .brand3 .brand1Cont {
+    max-width: 160px;
+    min-height: 32px;
+  }
+  .brandsSection .brandContainer .brandBar .brand3 .brand1Cont img {
+    width: 100%;
+    height: 100%;
+  }
+}
+.brandsSection .brandContainer .brandBar .brand4 {
+  max-width: 284px;
+  min-height: 249px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand4 {
+    max-width: 230px;
+    min-height: 240px;
+  }
+}
+.brandsSection .brandContainer .brandBar .brand4 .brand1logo {
+  max-width: 284px;
+  min-height: 193px;
+}
+.brandsSection .brandContainer .brandBar .brand4 .brand1logo img {
+  width: 100%;
+  height: 100%;
+}
+.brandsSection .brandContainer .brandBar .brand4 .brand1Cont {
+  max-width: 60px;
+  min-height: 32px;
+}
+.brandsSection .brandContainer .brandBar .brand4 .brand1Cont img {
+  width: 100%;
+  height: 100%;
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand4 {
+    max-width: 284px;
+    min-height: 249px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+  }
+}
+@media screen and (max-width: 1440px) and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand4 {
+    max-width: 230px;
+    min-height: 240px;
+  }
+}
+@media screen and (max-width: 1440px) {
+  .brandsSection .brandContainer .brandBar .brand4 .brand1logo {
+    max-width: 284px;
+    min-height: 193px;
+  }
+  .brandsSection .brandContainer .brandBar .brand4 .brand1logo img {
+    width: 100%;
+    height: 100%;
+  }
+  .brandsSection .brandContainer .brandBar .brand4 .brand1Cont {
+    max-width: 50px;
+    min-height: 32px;
+  }
+  .brandsSection .brandContainer .brandBar .brand4 .brand1Cont img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.featuresSection .featuresContainer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+  min-height: 643px;
+}
+@media screen and (max-width: 1440px) {
+  .featuresSection .featuresContainer {
+    max-width: 1098px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer {
+    min-height: 500px;
+  }
+}
+.featuresSection .featuresContainer .featuretopRow .featuretopCol {
+  max-width: 660px;
+  min-height: 155px;
+}
+.featuresSection .featuresContainer .featuretopRow .featuretopCol h2 {
+  text-align: center;
+}
+.featuresSection .featuresContainer .featuretopRow .featuretopCol h2 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .featuresSection .featuresContainer .featuretopRow .featuretopCol h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .featuresSection .featuresContainer .featuretopRow .featuretopCol h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer .featuretopRow .featuretopCol h2 span {
+    font-size: 40px;
+  }
+}
+.featuresSection .featuresContainer .featurebottomRow {
+  max-width: 1024px;
+  min-height: 226px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.featuresSection .featuresContainer .featurebottomRow .featureCol1 {
+  max-width: 202px;
+  min-height: 78px;
+}
+.featuresSection .featuresContainer .featurebottomRow .featureCol1 h3 {
+  font-size: 63px;
+  margin: 0px;
+}
+@media screen and (max-width: 1200px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol1 h3 {
+    font-size: 56px;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol1 h3 {
+    font-size: 40px;
+  }
+}
+.featuresSection .featuresContainer .featurebottomRow .featureCol1 .primaryPahra {
+  font-size: 14px;
+  text-align: center;
+  min-height: 44px;
+  width: 100%;
+  max-width: 202px;
+  color: #58595D;
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol1 .primaryPahra {
+    font-size: 10px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol1 .primaryPahra {
+    max-width: 153px;
+    min-height: 32px;
+  }
+}
+.featuresSection .featuresContainer .featurebottomRow .featureCol2 .btnbox1 {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+.featuresSection .featuresContainer .featurebottomRow .featureCol2 .primaryBtn2 {
+  min-height: 180px;
+  padding: 0px 27px;
+}
+.featuresSection .featuresContainer .featurebottomRow .featureCol2 .primaryPahra {
+  font-size: 14px;
+  text-align: center;
+  min-height: 26px;
+  width: 100%;
+  max-width: 100%;
+  color: #58595D;
+  margin-top: 10px;
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol2 .primaryPahra {
+    font-size: 10px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol2 .primaryPahra {
+    min-height: 18px;
+  }
+}
+.featuresSection .featuresContainer .featurebottomRow .featureCol3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.featuresSection .featuresContainer .featurebottomRow .featureCol3 h3 {
+  font-size: 63px;
+  max-width: 241px;
+  min-height: 78px;
+}
+@media screen and (max-width: 1200px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol3 h3 {
+    font-size: 56px;
+    max-width: 215px;
+    min-height: 69px;
+    width: 100%;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol3 h3 {
+    font-size: 40px;
+    max-width: 154px;
+    min-height: 50px;
+  }
+}
+.featuresSection .featuresContainer .featurebottomRow .featureCol3 .primaryPahra {
+  font-size: 14px;
+  text-align: center;
+  min-height: 44px;
+  width: 100%;
+  max-width: 202px;
+  color: #58595D;
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol3 .primaryPahra {
+    font-size: 10px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .featuresSection .featuresContainer .featurebottomRow .featureCol3 .primaryPahra {
+    max-width: 148px;
+    min-height: 32px;
+  }
+}
+
+.instructionSection {
+  background-color: #FDF3EA;
+}
+.instructionSection .instrContainer {
+  min-height: 2637px;
+  height: 100%;
+  width: 100%;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer {
+    max-width: 1098px;
+    min-height: 2415px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer {
+    min-height: 1000px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .instructionSection .instrContainer {
+    width: 100%;
+  }
+}
+.instructionSection .instrContainer .instrutopRow {
+  display: flex;
+  justify-content: center;
+  min-height: 2637px;
+  height: 100%;
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow {
+    min-height: 1000px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 868px;
+  min-height: 240px;
+  background-color: #FDF3EA;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol {
+    max-width: 860px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol h2 {
+    word-wrap: break-word;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol h2 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol h2 span {
+    font-size: 40px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol2 {
+  max-width: 1290px;
+  min-height: 663px;
+  display: flex;
+  align-items: center;
+  background-color: #FDF3EA;
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 {
+    display: flex;
+    justify-content: center;
+    min-height: 450px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont {
+  max-width: 516px;
+  min-height: 527px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #FDF3EA;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont {
+    max-width: 400px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont {
+    min-height: 480px;
+    max-width: 516px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont {
+    min-height: 363px;
+    max-width: 363px;
+    align-items: center;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont h3 {
+  background-color: #FDF3EA;
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont h3 {
+    text-align: center;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont h3 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont h3 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont h3 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont h3 span {
+    font-size: 40px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .primaryPahra {
+  background-color: #FDF3EA;
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .primaryPahra {
+    text-align: center;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox {
+  border: 1px solid grey;
+  padding: 30px 20px 20px 20px;
+  min-height: 167px;
+  max-width: 516px;
+  border-radius: 15px;
+  position: relative;
+  background-color: #FDF3EA;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox {
+    min-height: 118px;
+    max-width: 340px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox {
+    min-height: 118px;
+    max-width: 370px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox {
+    min-height: 124px;
+    max-width: 300px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox .primaryPahra {
+    margin-bottom: 10px;
+    text-align: start;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox .commas {
+  position: absolute;
+  font-size: 60px;
+  top: -33px;
+  left: 30px;
+  height: 44px;
+  font-family: "Courier New", monospace;
+  color: #FF6D2C;
+  background-color: #FDF3EA;
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox span {
+    font-size: 10px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox img {
+  margin-left: 260px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox img {
+    margin-left: 101px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox img {
+    margin-left: 101px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol2 .intrInnerCont .innercontmailbox img {
+    margin-left: 41px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol3 {
+  justify-content: end;
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 {
+    display: flex;
+    justify-content: center;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont {
+  max-width: 725px;
+  min-height: 553px;
+  width: 100%;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont {
+    min-height: 478px;
+    max-width: 608px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont {
+    min-height: 478px;
+    max-width: 608px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont {
+    min-height: 374px;
+    max-width: 434px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont h3 {
+  width: 100%;
+  max-width: 675px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont h3 {
+    max-width: 605px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont h3 {
+    max-width: 605px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont h3 {
+    max-width: 433px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .primaryPahra {
+  max-width: 580px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .primaryPahra {
+    max-width: 430px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .primaryPahra {
+    max-width: 430px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .primaryPahra {
+    max-width: 271px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox {
+  max-width: 725px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox {
+    max-width: 538px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox {
+    max-width: 538px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox {
+    min-height: 134px;
+    max-width: 380px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox .primaryPahra {
+  max-width: 666px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox .primaryPahra {
+    max-width: 496px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox .primaryPahra {
+    max-width: 496px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox .primaryPahra {
+    max-width: 338px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox img {
+  margin-left: 512px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox img {
+    margin-left: 344px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox img {
+    margin-left: 344px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol3 .intrInnerCont .innercontmailbox img {
+    margin-left: 230px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 {
+    display: flex;
+    justify-content: center;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont {
+  max-width: 535px;
+  min-height: 553px;
+  width: 100%;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont {
+    max-width: 400px;
+    min-height: 444px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont {
+    max-width: 400px;
+    min-height: 444px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont {
+    min-height: 348px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont h3 {
+  width: 100%;
+  max-width: 362px;
+  min-height: 98px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont h3 {
+    max-width: 324px;
+    min-height: 80px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont h3 {
+    max-width: 324px;
+    min-height: 80px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont h3 {
+    min-height: 55px;
+    max-width: 232px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .primaryPahra {
+  max-width: 460px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .primaryPahra {
+    max-width: 342px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .primaryPahra {
+    max-width: 342px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .primaryPahra {
+    max-width: 228px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox {
+  max-width: 530px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox {
+    min-height: 148px;
+    max-width: 400px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox {
+    min-height: 148px;
+    max-width: 400px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox {
+    max-width: 270px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox .primaryPahra {
+  max-width: 485px;
+}
+@media screen and (max-width: 1440px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox .primaryPahra {
+    max-width: 356px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox .primaryPahra {
+    max-width: 356px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox .primaryPahra {
+    max-width: 228px;
+  }
+}
+.instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox img {
+  margin-left: 160px;
+  min-height: 25px;
+  max-width: 90px;
+}
+@media screen and (max-width: 768px) {
+  .instructionSection .instrContainer .instrutopRow .instrutopCol4 .intrInnerCont .innercontmailbox img {
+    min-height: 20px;
+    max-width: 60px;
+    margin-left: 20px;
+  }
+}
+
+.brandInstructionSection .braninstrContainer {
+  min-height: 1350px;
+  max-width: 1440px;
+  display: flex;
+  justify-content: center;
+}
+@media screen and (max-width: 1440px) {
+  .brandInstructionSection .braninstrContainer {
+    max-width: 1098px;
+    min-height: 1435px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .brandInstructionSection .braninstrContainer {
+    min-height: 1200px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 1290px;
+  width: 100%;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol1 {
+  max-width: 1024px;
+  min-height: 168px;
+}
+@media screen and (max-width: 1440px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol1 {
+    max-width: 840px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol1 h2 {
+  margin: auto;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol1 h2 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol1 h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol1 h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol1 h2 span {
+    font-size: 40px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 {
+  max-width: 1290px;
+  width: 100%;
+  min-height: 961px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+@media screen and (max-width: 1200px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 {
+    min-height: 900px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow {
+  display: flex;
+  justify-content: space-between;
+}
+@media screen and (max-width: 992px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandMainCol {
+    display: flex;
+    justify-content: center;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 {
+  max-width: 410px;
+  min-height: 460px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #FDF3EA;
+  margin: 10px;
+}
+@media screen and (max-width: 1200px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 {
+    min-height: 430px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 {
+    max-width: 400px;
+    min-height: 435px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 .cardTop {
+  max-width: 330px;
+  min-height: 208px;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 .cardTop {
+    max-width: 300px;
+    min-height: 190px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 .cardTop img {
+  width: 100%;
+  height: 100%;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 .cardBottom {
+  max-width: 330px;
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 .cardBottom {
+    max-width: 300px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 .cardBottom h4 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol1 .cardBottom .primaryPahra {
+  font-size: 16px;
+  text-align: center;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 {
+  max-width: 410px;
+  min-height: 460px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #E0F8F2;
+  margin: 10px;
+}
+@media screen and (max-width: 1200px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 {
+    min-height: 430px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 {
+    max-width: 400px;
+    min-height: 435px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 .cardTop {
+  max-width: 330px;
+  min-height: 208px;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 .cardTop {
+    max-width: 300px;
+    min-height: 190px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 .cardTop img {
+  width: 100%;
+  height: 100%;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 .cardBottom {
+  max-width: 330px;
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 .cardBottom {
+    max-width: 300px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 .cardBottom h4 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol2 .cardBottom .primaryPahra {
+  font-size: 16px;
+  text-align: center;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 {
+  max-width: 410px;
+  min-height: 460px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #EEECFF;
+  margin: 10px;
+}
+@media screen and (max-width: 1200px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 {
+    min-height: 430px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 {
+    max-width: 400px;
+    min-height: 435px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 .cardTop {
+  max-width: 330px;
+  min-height: 208px;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 .cardTop {
+    max-width: 300px;
+    min-height: 190px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 .cardTop img {
+  width: 100%;
+  height: 100%;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 .cardBottom {
+  max-width: 330px;
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 .cardBottom {
+    max-width: 300px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 .cardBottom h4 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol3 .cardBottom .primaryPahra {
+  font-size: 16px;
+  text-align: center;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 {
+  max-width: 410px;
+  min-height: 460px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #D9F2F7;
+  margin: 10px;
+}
+@media screen and (max-width: 1200px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 {
+    min-height: 430px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 {
+    max-width: 400px;
+    min-height: 435px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 .cardTop {
+  max-width: 330px;
+  min-height: 208px;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 .cardTop {
+    max-width: 300px;
+    min-height: 190px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 .cardTop img {
+  width: 100%;
+  height: 100%;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 .cardBottom {
+  max-width: 330px;
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 .cardBottom {
+    max-width: 300px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 .cardBottom h4 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol4 .cardBottom .primaryPahra {
+  font-size: 16px;
+  text-align: center;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 {
+  max-width: 410px;
+  min-height: 460px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #FAEDED;
+  margin: 10px;
+}
+@media screen and (max-width: 1200px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 {
+    min-height: 430px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 {
+    max-width: 400px;
+    min-height: 435px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 .cardTop {
+  max-width: 330px;
+  min-height: 208px;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 .cardTop {
+    max-width: 300px;
+    min-height: 190px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 .cardTop img {
+  width: 100%;
+  height: 100%;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 .cardBottom {
+  max-width: 330px;
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 .cardBottom {
+    max-width: 300px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 .cardBottom h4 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol5 .cardBottom .primaryPahra {
+  font-size: 16px;
+  text-align: center;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 {
+  max-width: 410px;
+  min-height: 460px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #F1F1F1;
+  margin: 10px;
+}
+@media screen and (max-width: 1200px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 {
+    min-height: 430px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 {
+    max-width: 400px;
+    min-height: 435px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 .cardTop {
+  max-width: 330px;
+  min-height: 208px;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 .cardTop {
+    max-width: 300px;
+    min-height: 190px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 .cardTop img {
+  width: 100%;
+  height: 100%;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 .cardBottom {
+  max-width: 330px;
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+@media screen and (max-width: 768px) {
+  .brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 .cardBottom {
+    max-width: 300px;
+  }
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 .cardBottom h4 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+}
+.brandInstructionSection .braninstrContainer .brandinstrRow .brandinstrCol2 .brandCardRow .brandCardCol6 .cardBottom .primaryPahra {
+  font-size: 16px;
+  text-align: center;
+}
+
+.fastresultSection {
+  background-color: #E3F8F8;
+}
+.fastresultSection .fstresContainer {
+  max-width: 1440px;
+  min-height: 899px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+@media screen and (max-width: 1440px) {
+  .fastresultSection .fstresContainer {
+    max-width: 1098px;
+    min-height: 800px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .fastresultSection .fstresContainer {
+    min-height: 670px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .fastresultSection .fstresContainer {
+    min-height: 570px;
+  }
+}
+.fastresultSection .fstresContainer .fstrsultRow .fstrsulCol {
+  max-width: 779px;
+  min-height: 151px;
+  margin: auto;
+}
+@media screen and (max-width: 768px) {
+  .fastresultSection .fstresContainer .fstrsultRow .fstrsulCol {
+    min-height: 103px;
+  }
+}
+.fastresultSection .fstresContainer .fstrsultRow .fstrsulCol h2 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .fastresultSection .fstresContainer .fstrsultRow .fstrsulCol h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .fastresultSection .fstresContainer .fstrsultRow .fstrsulCol h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .fastresultSection .fstresContainer .fstrsultRow .fstrsulCol h2 span {
+    font-size: 40px;
+  }
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol {
+  min-height: 600px;
+  max-width: 1290px;
+  display: flex;
+  align-items: center;
+}
+@media screen and (max-width: 1440px) {
+  .fastresultSection .fstresContainer .rowBottom .bottomCol {
+    min-height: 500px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .fastresultSection .fstresContainer .rowBottom .bottomCol {
+    min-height: 467px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .fastresultSection .fstresContainer .rowBottom .bottomCol {
+    min-height: 390px;
+  }
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item {
+  max-width: 515px;
+  border: none;
+  background-color: #E3F8F8;
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item h2 {
+  min-height: 54px;
+  background-color: #E3F8F8;
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item .accordion-header .accordion-button:not(.collapsed) {
+  background-color: #E3F8F8;
+  color: #2E2F35;
+  opacity: 1;
+  box-shadow: none;
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item .accordion-header .accordion-button:not(.collapsed) span {
+  color: #009387;
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item .accordion-header .accordion-button {
+  background-color: #E3F8F8;
+  color: #2E2F35;
+  font-weight: 700;
+  opacity: 0.5;
+  font-size: 36px;
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item .accordion-header .accordion-button span {
+  color: #009387;
+  margin-right: 50px;
+  font-family: "Patrick Hand", cursive;
+  font-size: 48px;
+}
+@media screen and (max-width: 576px) {
+  .fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item .accordion-header .accordion-button span {
+    font-size: 25px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item .accordion-header .accordion-button {
+    font-size: 28px;
+  }
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item .accordion-header .accordion-button:focus {
+  box-shadow: none;
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item .accordion-header .accordion-button::after {
+  display: none;
+}
+.fastresultSection .fstresContainer .rowBottom .bottomCol .accordion .accordion-item .accordion-body {
+  padding-left: 132px;
+  font-size: 20px;
+  padding-top: 0px;
+  background-color: #E3F8F8;
+}
+
+.postSection .postContainer {
+  max-width: 1440px;
+  min-height: 700px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 20px 0px;
+}
+@media screen and (max-width: 1440px) {
+  .postSection .postContainer {
+    max-width: 1098px;
+    min-height: 500px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .postSection .postContainer {
+    min-height: 580px;
+  }
+}
+.postSection .postContainer .postRow .postCol {
+  max-width: 608px;
+  min-height: 82px;
+  margin: auto;
+}
+.postSection .postContainer .postRow .postCol h2 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .postSection .postContainer .postRow .postCol h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .postSection .postContainer .postRow .postCol h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .postSection .postContainer .postRow .postCol h2 span {
+    font-size: 40px;
+  }
+}
+.postSection .postContainer .rowBottom .bottomCol {
+  min-height: 328px;
+}
+.postSection .postContainer .rowBottom .bottomCol .swiper .swiper-slide {
+  width: 420px !important;
+}
+@media screen and (max-width: 1440px) {
+  .postSection .postContainer .rowBottom .bottomCol .swiper .swiper-slide {
+    width: 300px !important;
+  }
+}
+.postSection .postContainer .rowBottom .bottomCol .swiper .swiper-slide .swipperImg {
+  max-width: 400px;
+  min-height: 238px;
+}
+.postSection .postContainer .rowBottom .bottomCol .swiper .swiper-slide .swipperImg img {
+  width: 100%;
+  height: 100%;
+}
+.postSection .postContainer .btnRow .btnCol {
+  display: flex;
+  justify-content: center;
+}
+
+.campaignSection {
+  background-color: #EEECFF;
+}
+.campaignSection .campaignContainer {
+  max-width: 1440px;
+  min-height: 692px;
+}
+@media screen and (max-width: 1440px) {
+  .campaignSection .campaignContainer {
+    max-width: 1098px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol1 .campaignCol1IMG {
+  max-width: 613px;
+  min-height: 602px;
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol1 .campaignCol1IMG img {
+  width: 100%;
+  height: 100%;
+}
+@media screen and (max-width: 768px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont {
+  max-width: 613px;
+  min-height: 567px;
+}
+@media screen and (max-width: 1440px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont {
+    max-width: 478px;
+    min-height: 500px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont {
+    min-height: 553px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont {
+    min-height: 553px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont {
+    min-height: 344px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont h2 {
+  text-align: start;
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont h2 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont h2 span {
+    font-size: 40px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont h2 {
+    min-width: 100%;
+    width: 100%;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 768px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont .primaryPahra {
+    padding: 0px 20px;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 768px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont .innerContRow .innerContCol {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont .innerContRow .innerContCol h4 {
+  font-size: 34px;
+  font-weight: 700;
+  max-width: 127px;
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont .innerContRow .innerContCol .primaryPahra {
+  max-width: 153px;
+  min-height: 33px;
+}
+@media screen and (max-width: 1440px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont .innerContRow .innerContCol .primaryPahra {
+    min-height: 23px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont .innerContRow .innerContCol .primaryPahra {
+    padding: 0px;
+    min-height: 18px;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 576px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont .innerContRow .innerContCol .primaryPahra {
+    margin-bottom: 7px;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont .primaryBtn1 {
+  max-width: 185px;
+  margin-bottom: 10px;
+}
+@media screen and (max-width: 768px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .tab-content .tab-pane .campaignCol2Cont .primaryBtn1 {
+    width: 125px;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs {
+  max-width: 585px;
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage1 {
+  max-width: 63px;
+  min-height: 28px;
+  padding: 0px;
+}
+@media screen and (max-width: 1440px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage1 {
+    width: 50px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage1 {
+    width: 42px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage1 {
+    width: 30px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage1 {
+    width: 50px;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage1 img {
+  width: 100%;
+  height: 100%;
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link:hover {
+  border: 1px solid transparent;
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link.active {
+  background-color: #EEECFF;
+  border: none;
+  border-bottom: 4px solid #009387;
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage2 {
+  max-width: 143px;
+  min-height: 28px;
+  padding: 0px;
+}
+@media screen and (max-width: 1440px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage2 {
+    width: 110px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage2 {
+    width: 88px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage2 {
+    width: 60px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage2 {
+    width: 110px;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage2 img {
+  width: 100%;
+  height: 100%;
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage3 {
+  max-width: 68px;
+  min-height: 28px;
+  padding: 0px;
+}
+@media screen and (max-width: 1440px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage3 {
+    width: 63px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage3 {
+    width: 56px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage3 {
+    width: 40px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage3 {
+    width: 63px;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage3 img {
+  width: 100%;
+  height: 100%;
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage4 {
+  max-width: 166px;
+  min-height: 28px;
+  padding: 0px;
+}
+@media screen and (max-width: 1440px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage4 {
+    width: 130px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage4 {
+    width: 127px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage4 {
+    width: 70px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage4 {
+    width: 130px;
+  }
+}
+.campaignSection .campaignContainer .campaignRow .campaignCol2 .nav-tabs .nav-item .nav-link .campimage4 img {
+  width: 100%;
+  height: 100%;
+}
+
+.riskSection {
+  background-color: #FF6D2C;
+}
+.riskSection .riskContainer {
+  max-width: 1440px;
+  min-height: 600px;
+  padding: 0px 20px;
+}
+@media screen and (max-width: 1440px) {
+  .riskSection .riskContainer {
+    max-width: 1098px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .riskSection .riskContainer {
+    min-height: 550px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .riskSection .riskContainer {
+    min-height: 465px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .riskSection .riskContainer {
+    min-height: 420px;
+  }
+}
+.riskSection .riskContainer .riskRow .riskCol1 {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media screen and (max-width: 768px) {
+  .riskSection .riskContainer .riskRow .riskCol1 {
+    width: 100%;
+  }
+}
+.riskSection .riskContainer .riskRow .riskCol1 .riskCont {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  min-height: 420px;
+}
+@media screen and (max-width: 768px) {
+  .riskSection .riskContainer .riskRow .riskCol1 .riskCont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 325px;
+  }
+}
+.riskSection .riskContainer .riskRow .riskCol1 .riskCont h2 {
+  text-align: start;
+  color: #fff;
+}
+@media screen and (max-width: 768px) {
+  .riskSection .riskContainer .riskRow .riskCol1 .riskCont h2 {
+    text-align: center;
+  }
+}
+.riskSection .riskContainer .riskRow .riskCol1 .riskCont .primaryPahra {
+  color: #fff;
+}
+@media screen and (max-width: 768px) {
+  .riskSection .riskContainer .riskRow .riskCol1 .riskCont .primaryPahra {
+    text-align: center;
+  }
+}
+.riskSection .riskContainer .riskRow .riskCol1 .riskCont .riskRating {
+  display: flex;
+}
+.riskSection .riskContainer .riskRow .riskCol1 .riskCont .riskRating .box2 {
+  padding-left: 40px;
+  color: #fff;
+}
+.riskSection .riskContainer .riskRow .riskCol1 .riskCont .primaryPahra {
+  color: #fff;
+}
+@media screen and (max-width: 768px) {
+  .riskSection .riskContainer .riskRow .riskCol1 .riskCont .primaryPahra {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 768px) {
+  .riskSection .riskContainer .riskRow .riskCol2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+.riskSection .riskContainer .riskRow .riskCol2 .riskImg {
+  width: 596px;
+  height: 600px;
+}
+@media screen and (max-width: 1200px) {
+  .riskSection .riskContainer .riskRow .riskCol2 .riskImg {
+    width: 498px;
+    height: 550px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .riskSection .riskContainer .riskRow .riskCol2 .riskImg {
+    width: 394px;
+    height: 467px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .riskSection .riskContainer .riskRow .riskCol2 .riskImg {
+    display: none;
+  }
+}
+.riskSection .riskContainer .riskRow .riskCol2 .riskImg img {
+  width: 100%;
+  height: 100%;
+}
+
+.trendSection {
+  background-color: #F3FAFA;
+}
+.trendSection .trendContainer {
+  max-width: 1440px;
+  min-height: 737px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+@media screen and (max-width: 1440px) {
+  .trendSection .trendContainer {
+    max-width: 1098px;
+  }
+}
+.trendSection .trendContainer .trendRow .trendCol1 {
+  margin: auto;
+  max-width: 738px;
+  min-height: 92px;
+}
+.trendSection .trendContainer .trendRow .trendCol1 h2 span {
+  font-family: "Patrick Hand", cursive;
+  color: #009387;
+  font-weight: 400;
+  font-size: 64px;
+}
+@media screen and (max-width: 1440px) {
+  .trendSection .trendContainer .trendRow .trendCol1 h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .trendSection .trendContainer .trendRow .trendCol1 h2 span {
+    font-size: 56px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .trendSection .trendContainer .trendRow .trendCol1 h2 span {
+    font-size: 40px;
+  }
+}
+.trendSection .trendContainer .trendBottomRow {
+  max-width: 1290px;
+  width: 100%;
+  min-height: 396px;
+}
+.trendSection .trendContainer .trendBottomRow .bottomCol1 {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+@media screen and (max-width: 768px) {
+  .trendSection .trendContainer .trendBottomRow .bottomCol1 {
+    width: 100%;
+  }
+}
+.trendSection .trendContainer .trendBottomRow .bottomCol1 .innercont {
+  max-width: 410px;
+  min-height: 360px;
+}
+.trendSection .trendContainer .trendBottomRow .bottomCol1 .innercont .trendimg {
+  max-width: 410px;
+  min-height: 272px;
+}
+.trendSection .trendContainer .trendBottomRow .bottomCol1 .innercont .trendimg img {
+  width: 100%;
+  height: 100%;
+}
+.trendSection .trendContainer .trendBottomRow .bottomCol1 .innercont .primaryPahra {
+  font-size: 28px;
+  font-weight: 700;
+  padding-top: 10px;
+}
+@media screen and (max-width: 1200px) {
+  .trendSection .trendContainer .trendBottomRow .bottomCol1 .innercont .primaryPahra {
+    font-size: 20px;
+    margin: auto;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 768px) {
+  .trendSection .trendContainer .trendBottomRow .bottomCol1 .innercont .primaryPahra {
+    font-size: 16px;
+  }
+}
+
+.footer {
+  background-color: #fff;
+}
+.footer .footContainer {
+  min-height: 593px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  padding-bottom: 0px;
+}
+@media screen and (max-width: 1440px) {
+  .footer .footContainer {
+    max-width: 1098px;
+  }
+}
+.footer .footContainer .footCont {
+  min-height: 498px;
+  max-width: 1290px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.footer .footContainer .footCont .footTopRow {
+  max-width: 1290px;
+  min-height: 246px;
+  height: 100%;
+}
+@media screen and (max-width: 768px) {
+  .footer .footContainer .footCont .footTopRow .topcol1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.footer .footContainer .footCont .footTopRow .topcol1 .footlogo {
+  max-width: 112px;
+  min-height: 110px;
+}
+.footer .footContainer .footCont .footTopRow .topcol1 .footlogo img {
+  width: 100%;
+  height: 100%;
+}
+.footer .footContainer .footCont .footTopRow .topcol1 .primaryPahra {
+  max-width: 380px;
+  min-height: 96px;
+  margin-top: 25px;
+}
+@media screen and (max-width: 768px) {
+  .footer .footContainer .footCont .footTopRow .topcol1 .primaryPahra {
+    min-height: 40px;
+    text-align: center;
+  }
+}
+.footer .footContainer .footCont .footTopRow .topcol2 {
+  display: flex;
+  justify-content: space-between;
+}
+@media screen and (max-width: 768px) {
+  .footer .footContainer .footCont .footTopRow .topcol2 {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .footer .footContainer .footCont .footTopRow .topcol2 {
+    flex-direction: column;
+  }
+}
+.footer .footContainer .footCont .footTopRow .topcol2 ul {
+  list-style: none;
+}
+.footer .footContainer .footCont .footTopRow .topcol2 ul li {
+  padding: 10px 0px;
+}
+.footer .footContainer .footCont .footTopRow .topcol2 ul li:hover {
+  color: #009387;
+  cursor: pointer;
+}
+.footer .footContainer .footCont .footTopRow .topcol2 ul h5 {
+  font-size: 13px;
+  font-weight: 700px;
+}
+.footer .footContainer .footCont .footTopRow .topcol2 ul .heading:hover {
+  color: #000;
+}
+.footer .footContainer .footCont .footTopRow .topcol2 .ul2 {
+  padding-top: 40px;
+}
+.footer .footContainer .footCont .bottomRow {
+  max-width: 1290px;
+  min-height: 154px;
+  border-top: 1px solid #E6E6E7;
+}
+.footer .footContainer .footCont .bottomRow .bootmfootcol1 {
+  display: flex;
+  align-items: center;
+}
+@media screen and (max-width: 768px) {
+  .footer .footContainer .footCont .bottomRow .bootmfootcol1 {
+    width: 100%;
+    justify-content: center;
+  }
+}
+.footer .footContainer .footCont .bottomRow .bootmfootcol1 .leftfootlogo {
+  max-width: 276px;
+  min-height: 58px;
+}
+.footer .footContainer .footCont .bottomRow .bootmfootcol1 .leftfootlogo .footlogoend {
+  max-width: 130px;
+  min-height: 24px;
+}
+@media screen and (max-width: 768px) {
+  .footer .footContainer .footCont .bottomRow .bootmfootcol1 .leftfootlogo .footlogoend {
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+}
+.footer .footContainer .footCont .bottomRow .bootmfootcol1 .leftfootlogo .footlogoend img {
+  width: 100%;
+  height: 100%;
+}
+.footer .footContainer .footCont .bottomRow .bootmfootcol1 .leftfootlogo .primaryPahra {
+  font-size: 14px;
+  min-height: 21px;
+}
+@media screen and (max-width: 768px) {
+  .footer .footContainer .footCont .bottomRow .bootmfootcol1 .leftfootlogo .primaryPahra {
+    text-align: center;
+  }
+}
+.footer .footContainer .footCont .bottomRow .bootmfootcol2 {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+@media screen and (max-width: 768px) {
+  .footer .footContainer .footCont .bottomRow .bootmfootcol2 {
+    width: 100%;
+    justify-content: center;
+  }
+}
+.footer .footContainer .footCont .bottomRow .bootmfootcol2 .footBtn {
+  max-width: 265px;
+  min-height: 58px;
+}
+
+.loginSection {
+  background-color: #FDF3EA;
+  align-items: center;
+}
+.loginSection .loginContainer .outerBox {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  max-width: 450px;
+  min-height: 600px;
+  margin: auto;
+  padding: 20px;
+  background-color: #e0f8f2;
+  border-radius: 10px;
+}
+.loginSection .loginContainer .outerBox .headBar {
+  min-height: 30px;
+}
+.loginSection .loginContainer .outerBox .headBar .logo {
+  margin: auto;
+  max-width: 163px;
+  min-height: 31px;
+}
+.loginSection .loginContainer .outerBox .headBar .logo img {
+  width: 100%;
+  height: 100%;
+}
+.loginSection .loginContainer .outerBox .middleBox {
+  max-width: 450px;
+  min-height: 250px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.loginSection .loginContainer .outerBox .middleBox .username .icon {
+  font-size: 34px;
+  padding-top: 0px;
+  display: flex;
+  justify-content: end;
+  color: #009387;
+}
+@media screen and (max-width: 768px) {
+  .loginSection .loginContainer .outerBox .middleBox .username .icon {
+    justify-content: center;
+    width: 100%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .loginSection .loginContainer .outerBox .middleBox .username .form-floating {
+    width: 100%;
+  }
+}
+.loginSection .loginContainer .outerBox .middleBox .username .form-floating .form-control {
+  background-color: #E3F8F8;
+  border: 1px solid #fff;
+}
+.loginSection .loginContainer .outerBox .middleBox .username .form-floating .form-control:focus {
+  box-shadow: none;
+  border: 1px solid #fff;
+}
+.loginSection .loginContainer .outerBox .middleBox .username .form-floating label {
+  left: 10px;
+  color: #009387;
+}
+.loginSection .loginContainer .outerBox .middleBox .pass .icon2 {
+  font-size: 34px;
+  padding-top: 0px;
+  display: flex;
+  justify-content: end;
+  color: #009387;
+}
+@media screen and (max-width: 768px) {
+  .loginSection .loginContainer .outerBox .middleBox .pass .icon2 {
+    justify-content: center;
+    width: 100%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .loginSection .loginContainer .outerBox .middleBox .pass .form-floating {
+    width: 100%;
+  }
+}
+.loginSection .loginContainer .outerBox .middleBox .pass .form-floating .form-control {
+  background-color: #E3F8F8;
+  border: 1px solid #fff;
+}
+.loginSection .loginContainer .outerBox .middleBox .pass .form-floating .form-control:focus {
+  box-shadow: none;
+  border: 1px solid #fff;
+}
+.loginSection .loginContainer .outerBox .middleBox .pass .form-floating label {
+  left: 10px;
+  color: #009387;
+}
+.loginSection .loginContainer .outerBox .middleBox .btn button {
+  background-color: #FF6D2C;
+  color: #fff;
+  border: 2px solid #2e2f35;
+  box-shadow: 2.5px 2.5px #2e2f35;
+}
+.loginSection .loginContainer .outerBox .middleBox .btn button:hover {
+  background-color: #fff;
+  color: #FF6D2C;
+  border: 2px solid #FF6D2C;
+  box-shadow: 2.5px 2.5px #FF6D2C;
+  transition: 0.5s ease;
+}
+.loginSection .loginContainer .outerBox .footBox {
+  max-width: 450px;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.loginSection .loginContainer .outerBox .footBox .upperfoot {
+  max-width: 300px;
+  min-height: 134px;
+  height: 100%;
+}
+.loginSection .loginContainer .outerBox .footBox .upperfoot .footlogo {
+  max-width: 70px;
+  min-height: 70px;
+  margin: auto;
+}
+.loginSection .loginContainer .outerBox .footBox .upperfoot .footlogo img {
+  width: 100%;
+  height: 100%;
+}
+.loginSection .loginContainer .outerBox .footBox .upperfoot .primaryPahra {
+  padding-top: 5px;
+  text-align: center;
+  margin-bottom: 0px;
+}
+.loginSection .loginContainer .outerBox .footBox .lowerfoot {
+  max-width: 450px;
+  width: 100%;
+  height: 100%;
+}
+.loginSection .loginContainer .outerBox .footBox .lowerfoot .footul {
+  list-style: none;
+  display: flex;
+  padding: 0px 15px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  min-height: 50px;
+  margin-bottom: 0px;
+}
+@media screen and (max-width: 768px) {
+  .loginSection .loginContainer .outerBox .footBox .lowerfoot .footul {
+    flex-direction: column;
+  }
+}
+.loginSection .loginContainer .outerBox .footBox .lowerfoot .footul li a {
+  color: #2e2f35;
+  text-decoration: none;
+  font-size: 12px;
+  padding: 0px 10px;
+}
+.loginSection .loginContainer .outerBox .footBox .lowerfoot .footul li a:hover {
+  text-decoration: underline;
+  color: #009387;
+  transition: 0.5s ease;
+}
+.loginSection .loginContainer .outerBox .footBox .copyright {
+  font-size: 12px;
+  text-align: center;
+}/*# sourceMappingURL=main.css.map */

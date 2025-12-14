@@ -1,0 +1,57 @@
+.postSection {
+    .postContainer {
+        max-width: 1440px;
+        min-height: 700px;
+        background-color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        padding: 20px 0px;
+        @media screen and (max-width:$breakpoint-xxl) {
+            max-width: 1098px;
+            min-height: 500px;
+        }
+        @media screen and (max-width:$breakpoint-md) {
+            min-height: 580px;
+        }
+        .postRow {
+            .postCol {
+                max-width: 608px;
+                min-height: 82px;
+                margin: auto;
+                h2 {
+                    span {
+                        @include h2span;
+                    }
+                }
+            }
+        }
+        .rowBottom {
+            .bottomCol {
+                min-height: 328px;
+                .swiper {
+                    .swiper-slide {
+                        width: 420px !important;
+                        @media screen and (max-width:$breakpoint-xxl) {
+                            width: 300px !important;
+                        }
+                        .swipperImg {
+                            max-width: 400px;
+                            min-height: 238px;
+                        }
+                        .swipperImg img {
+                            width: 100%;
+                            height: 100%;
+                        }
+                    }
+                }
+            }
+        }
+        .btnRow {
+            .btnCol {
+                display: flex;
+                justify-content: center;
+            }
+        }
+    }
+}

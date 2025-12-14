@@ -1,0 +1,133 @@
+.fastresultSection {
+    background-color: #E3F8F8;
+
+    .fstresContainer {
+        max-width: 1440px;
+        min-height: 899px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+
+        @media screen and (max-width:$breakpoint-xxl) {
+            max-width: 1098px;
+            min-height: 800px;
+        }
+
+        @media screen and (max-width: $breakpoint-md) {
+            min-height: 670px;
+        }
+
+        @media screen and (max-width: $breakpoint-sm) {
+            min-height: 570px;
+        }
+
+        .fstrsultRow {
+            .fstrsulCol {
+                max-width: 779px;
+                min-height: 151px;
+                margin: auto;
+
+                @media screen and (max-width: $breakpoint-md) {
+                    min-height: 103px;
+                }
+
+                h2 {
+                    span {
+                        @include h2span;
+                    }
+                }
+            }
+        }
+
+        .rowBottom {
+            .bottomCol {
+                min-height: 600px;
+                max-width: 1290px;
+                display: flex;
+                align-items: center;
+
+                @media screen and (max-width:$breakpoint-xxl) {
+                    min-height: 500px;
+                }
+
+                @media screen and (max-width: $breakpoint-md) {
+                    min-height: 467px;
+                }
+
+                @media screen and (max-width: $breakpoint-sm) {
+                    min-height: 390px;
+                }
+
+                .accordion {
+                    .accordion-item {
+                        max-width: 515px;
+                        border: none;
+                        background-color: #E3F8F8;
+
+                        h2 {
+                            min-height: 54px;
+                            background-color: #E3F8F8;
+                        }
+
+                        .accordion-header {
+                            .accordion-button:not(.collapsed) {
+                                background-color: #E3F8F8;
+                                color: #2E2F35;
+
+                                span {
+                                    color: #009387;
+                                }
+
+                                opacity: 1;
+                                box-shadow: none;
+                            }
+
+                            .accordion-button {
+                                background-color: #E3F8F8;
+
+                                span {
+                                    color: #009387;
+                                    margin-right: 50px;
+                                    font-family: 'Patrick Hand', cursive;
+                                    font-size: 48px;
+
+                                    @media screen and (max-width:$breakpoint-sm) {
+                                        font-size: 25px;
+                                    }
+                                }
+
+                                color: #2E2F35;
+                                font-weight: 700;
+                                opacity: 0.5;
+                                font-size: 36px;
+
+                                @media screen and (max-width:$breakpoint-sm) {
+                                    font-size: 28px;
+                                }
+
+                            }
+
+                            .accordion-button:focus {
+                                box-shadow: none;
+                            }
+
+                            .accordion-button::after {
+                                display: none;
+                            }
+                        }
+
+                        .accordion-body {
+                            padding-left: 132px;
+                            font-size: 20px;
+                            padding-top: 0px;
+                            background-color: #E3F8F8;
+
+                        }
+
+                    }
+                }
+            }
+        }
+    }
+}

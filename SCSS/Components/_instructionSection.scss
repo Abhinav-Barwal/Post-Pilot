@@ -1,0 +1,407 @@
+.instructionSection {
+    background-color: #FDF3EA;
+
+    .instrContainer {
+        min-height: 2637px;
+        height: 100%;
+        width: 100%;
+
+        @media screen and (max-width:$breakpoint-xxl) {
+            max-width: 1098px;
+            min-height: 2415px;
+        }
+
+        @media screen and (max-width: $breakpoint-md) {
+            min-height: 1000px;
+        }
+
+        @media screen and (max-width: $breakpoint-sm) {
+            width: 100%;
+        }
+
+        .instrutopRow {
+            display: flex;
+            justify-content: center;
+            min-height: 2637px;
+            height: 100%;
+
+            @media screen and (max-width: $breakpoint-md) {
+                min-height: 1000px;
+            }
+
+            .instrutopCol {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                max-width: 868px;
+                min-height: 240px;
+                background-color: #FDF3EA;
+
+                @media screen and (max-width:$breakpoint-xxl) {
+                    max-width: 860px;
+                }
+
+                h2 {
+                    @media screen and (max-width: $breakpoint-sm) {
+                        word-wrap: break-word;
+                    }
+
+                    span {
+                        @include h2span;
+                    }
+                }
+            }
+
+            .instrutopCol2 {
+                max-width: 1290px;
+                min-height: 663px;
+                display: flex;
+                align-items: center;
+                background-color: #FDF3EA;
+
+                @media screen and (max-width: $breakpoint-md) {
+                    display: flex;
+                    justify-content: center;
+                    min-height: 450px;
+                }
+
+                .intrInnerCont {
+                    max-width: 516px;
+                    min-height: 527px;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+                    background-color: #FDF3EA;
+
+                    @media screen and (max-width: $breakpoint-xxl) {
+                        max-width: 400px;
+                    }
+
+                    @media screen and (max-width: $breakpoint-xl) {
+                        min-height: 480px;
+                        max-width: 516px;
+                    }
+
+                    @media screen and (max-width:$breakpoint-md) {
+                        min-height: 363px;
+                        max-width: 363px;
+                        align-items: center;
+                    }
+
+                    h3 {
+
+                        background-color: #FDF3EA;
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            text-align: center;
+                        }
+
+                        span {
+                            @include h2span;
+                        }
+                    }
+
+                    .primaryPahra {
+                        background-color: #FDF3EA;
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            text-align: center;
+                        }
+
+                    }
+
+                    .innercontmailbox {
+                        border: 1px solid grey;
+                        padding: 30px 20px 20px 20px;
+                        min-height: 167px;
+                        max-width: 516px;
+                        border-radius: 15px;
+                        position: relative;
+                        background-color: #FDF3EA;
+
+                        @media screen and (max-width: $breakpoint-xxl) {
+                            min-height: 118px;
+                            max-width: 340px;
+                        }
+
+                        @media screen and (max-width: $breakpoint-xl) {
+                            min-height: 118px;
+                            max-width: 370px;
+                        }
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            min-height: 124px;
+                            max-width: 300px;
+                        }
+
+                        .primaryPahra {
+                            @media screen and (max-width:$breakpoint-md) {
+                                margin-bottom: 10px;
+                                text-align: start;
+                            }
+                        }
+
+                        .commas {
+                            position: absolute;
+                            font-size: 60px;
+                            top: -33px;
+                            left: 30px;
+                            height: 44px;
+                            font-family: 'Courier New', monospace;
+                            color: $fourth-color;
+                            background-color: #FDF3EA;
+                        }
+
+                        span {
+                            @media screen and (max-width:$breakpoint-md) {
+                                font-size: 10px;
+                            }
+                        }
+
+                        img {
+                            margin-left: 260px;
+
+                            @media screen and (max-width: $breakpoint-xxl) {
+                                margin-left: 101px;
+                            }
+
+                            @media screen and (max-width: $breakpoint-xl) {
+                                margin-left: 101px;
+                            }
+
+                            @media screen and (max-width:$breakpoint-md) {
+                                margin-left: 41px;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .instrutopCol3 {
+                justify-content: end;
+
+                @media screen and (max-width: $breakpoint-md) {
+                    display: flex;
+                    justify-content: center;
+                }
+
+                .intrInnerCont {
+                    max-width: 725px;
+                    min-height: 553px;
+                    width: 100%;
+
+                    @media screen and (max-width: $breakpoint-xxl) {
+                        min-height: 478px;
+                        max-width: 608px;
+                    }
+
+                    @media screen and (max-width: $breakpoint-xl) {
+                        min-height: 478px;
+                        max-width: 608px;
+                    }
+
+                    @media screen and (max-width:$breakpoint-md) {
+                        min-height: 374px;
+                        max-width: 434px;
+                    }
+
+                    h3 {
+                        width: 100%;
+                        max-width: 675px;
+
+                        @media screen and (max-width: $breakpoint-xxl) {
+                            max-width: 605px;
+                        }
+
+                        @media screen and (max-width: $breakpoint-xl) {
+                            max-width: 605px;
+                        }
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            max-width: 433px;
+                        }
+
+                    }
+
+                    .primaryPahra {
+                        max-width: 580px;
+
+                        @media screen and (max-width: $breakpoint-xxl) {
+                            max-width: 430px;
+                        }
+
+                        @media screen and (max-width: $breakpoint-xl) {
+                            max-width: 430px;
+                        }
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            max-width: 271px;
+                        }
+                    }
+
+                    .innercontmailbox {
+                        max-width: 725px;
+
+                        @media screen and (max-width: $breakpoint-xxl) {
+                            max-width: 538px;
+                        }
+
+                        @media screen and (max-width: $breakpoint-xl) {
+                            max-width: 538px;
+                        }
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            min-height: 134px;
+                            max-width: 380px;
+                        }
+
+                        .primaryPahra {
+                            max-width: 666px;
+
+                            @media screen and (max-width: $breakpoint-xxl) {
+                                max-width: 496px;
+                            }
+
+                            @media screen and (max-width: $breakpoint-xl) {
+                                max-width: 496px;
+                            }
+
+                            @media screen and (max-width:$breakpoint-md) {
+                                max-width: 338px;
+                            }
+                        }
+
+                        img {
+                            margin-left: 512px;
+
+                            @media screen and (max-width: $breakpoint-xxl) {
+                                margin-left: 344px;
+                            }
+
+                            @media screen and (max-width: $breakpoint-xl) {
+                                margin-left: 344px;
+                            }
+
+                            @media screen and (max-width:$breakpoint-md) {
+                                margin-left: 230px;
+                            }
+                        }
+                    }
+
+                }
+            }
+
+            .instrutopCol4 {
+                @media screen and (max-width: $breakpoint-md) {
+                    display: flex;
+                    justify-content: center;
+                }
+
+                .intrInnerCont {
+                    max-width: 535px;
+                    min-height: 553px;
+                    width: 100%;
+
+                    @media screen and (max-width: $breakpoint-xxl) {
+                        max-width: 400px;
+                        min-height: 444px;
+                    }
+
+                    @media screen and (max-width: $breakpoint-xl) {
+                        max-width: 400px;
+                        min-height: 444px;
+                    }
+
+                    @media screen and (max-width:$breakpoint-md) {
+                        min-height: 348px;
+                    }
+
+                    h3 {
+                        width: 100%;
+                        max-width: 362px;
+                        min-height: 98px;
+
+                        @media screen and (max-width: $breakpoint-xxl) {
+                            max-width: 324px;
+                            min-height: 80px;
+                        }
+
+                        @media screen and (max-width: $breakpoint-xl) {
+                            max-width: 324px;
+                            min-height: 80px;
+                        }
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            min-height: 55px;
+                            max-width: 232px;
+                        }
+                    }
+
+                    .primaryPahra {
+                        max-width: 460px;
+
+                        @media screen and (max-width: $breakpoint-xxl) {
+                            max-width: 342px;
+                        }
+
+                        @media screen and (max-width: $breakpoint-xl) {
+                            max-width: 342px;
+                        }
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            max-width: 228px;
+                        }
+                    }
+
+                    .innercontmailbox {
+                        max-width: 530px;
+
+                        @media screen and (max-width: $breakpoint-xxl) {
+                            min-height: 148px;
+                            max-width: 400px;
+                        }
+
+                        @media screen and (max-width: $breakpoint-xl) {
+                            min-height: 148px;
+                            max-width: 400px;
+                        }
+
+                        @media screen and (max-width: $breakpoint-md) {
+                            max-width: 270px;
+                        }
+
+                        .primaryPahra {
+                            max-width: 485px;
+
+                            @media screen and (max-width: $breakpoint-xxl) {
+                                max-width: 356px;
+                            }
+
+                            @media screen and (max-width: $breakpoint-xl) {
+                                max-width: 356px;
+                            }
+
+                            @media screen and (max-width:$breakpoint-md) {
+                                max-width: 228px;
+                            }
+                        }
+
+                        img {
+                            margin-left: 160px;
+                            min-height: 25px;
+                            max-width: 90px;
+
+                            @media screen and (max-width:$breakpoint-md) {
+                                min-height: 20px;
+                                max-width: 60px;
+                                margin-left: 20px;
+                            }
+                        }
+                    }
+
+                }
+
+            }
+        }
+    }
+}

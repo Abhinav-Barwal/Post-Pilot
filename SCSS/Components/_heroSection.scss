@@ -1,0 +1,127 @@
+.heroSection {
+    background-color: #e0f8f2;
+
+    .heroContainer {
+        min-height: 756px;
+        background-image: url(/./IMG/hero\ IMG-2.png), url(/./IMG/hero\ IMG-1.png);
+        background-repeat: no-repeat;
+        background-position: right bottom;
+        display: flex;
+        align-items: center;
+
+        @media screen and (max-width:$breakpoint-xxl) {
+            max-width: 1098px;
+            min-height: 589px;
+            background-size: 450px;
+        }
+
+        @media screen and (max-width:$breakpoint-xl) {
+            min-height: 698px;
+        }
+
+        @media screen and (max-width: $breakpoint-lg) {
+            background-image: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media screen and (max-width:$breakpoint-md) {
+            min-height: 419px;
+        }
+
+        .herocontent {
+            max-width: 780px;
+            width: 100%;
+            min-height: 500px;
+
+            @media screen and (max-width:$breakpoint-xxl) {
+                min-height: 397px;
+                max-width: 560px;
+            }
+
+            @media screen and (max-width:$breakpoint-xl) {
+                min-height: 395px;
+            }
+
+            @media screen and (max-width:$breakpoint-md) {
+                min-height: 286px;
+                max-width: 372px;
+
+            }
+
+            h1 {
+                @media screen and (max-width:$breakpoint-md) {
+                    text-align: center;
+                }
+
+                span {
+                    @include h2span
+                }
+            }
+
+            .primaryPahra {
+                margin: 20px 0px;
+
+                @media screen and (max-width:$breakpoint-md) {
+                    text-align: center;
+                }
+            }
+
+            .bottomContent {
+                max-width: 370px;
+
+                .heroRating {
+                    display: flex;
+
+                    .box2 {
+                        padding: 0px 40px;
+                        max-width: 213px;
+                        min-height: 72px;
+
+                        @media screen and (max-width:$breakpoint-xl) {
+                            max-width: 195px;
+                            min-height: 70px;
+                            padding: 0px 35px;
+                        }
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            max-width: 134px;
+                            min-height: 60px;
+                            padding: 0px 25px;
+                        }
+
+                        .ratingPahra {
+                            font-size: 16px;
+                            font-weight: $third-weight;
+                            padding-top: 5px;
+
+                            @media screen and (max-width:$breakpoint-xl) {
+                                font-size: 15px;
+                            }
+
+                            @media screen and (max-width:$breakpoint-md) {
+                                font-size: 10px;
+                            }
+                        }
+                    }
+
+                    .box2 img {
+                        max-width: 21px;
+                        min-height: 19px;
+
+                        @media screen and (max-width:$breakpoint-xl) {
+                            max-width: 15px;
+                            min-height: 16px;
+                        }
+
+                        @media screen and (max-width:$breakpoint-md) {
+                            max-width: 8px;
+                            min-height: 10px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
